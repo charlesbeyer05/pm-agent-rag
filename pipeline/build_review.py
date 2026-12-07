@@ -3,7 +3,10 @@ from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment
 from openpyxl.formatting.rule import ColorScaleRule
 chunks = {c['chunk_id']: c for c in json.load(open(sys.argv[1]))}
-STRATS = ["Value","Quality/Growth","Macro","Credit","Event/Activist","Volatility","Thematic"]
+STRATS = ["Value","Quality/Growth","Macro","Credit","Event-driven","Volatility","Thematic","Universal"]
+# usage: build_review.py CHUNKS.json TAGS.txt OUT.xlsx [SAMPLE_SIZE] [EXCLUDE_IDS_FILE]
+SAMPLE_N = int(sys.argv[4]) if len(sys.argv) > 4 else 40
+EXCLUDE = set(open(sys.argv[5]).read().split()) if len(sys.argv) > 5 else set()
 rows = []
 for line in open(sys.argv[2], encoding='utf-8'):
     if line.startswith('#') or not line.strip(): continue
@@ -28,7 +31,7 @@ rd = wb.active; rd.title = "Read me"
 for t in ["Pilot review sheet: 3 interviews cut into question-and-answer chunks and tagged by Claude (2026-12-06).",
           "Sources: Druckenmiller (In Good Company, Nov 2024), Marks (In Good Company, Jun 2024), Rosenblum (Graham & Doddsville, Fall 2025).",
           "",
-          "WHAT TO DO: open the 'Spot check' tab. For each of the 40 rows, read the chunk text and mark Agree? Y or N. If N, write the right label.",
+          "WHAT TO DO: open the 'Spot check' tab. For each row, read the chunk text and mark Agree? Y or N. If N, write the right label.",
           "You are checking whether the LABELS fit the text. You are not judging whether the investor is right.",
           "",
           "COLUMNS",
@@ -41,33 +44,34 @@ for t in ["Pilot review sheet: 3 interviews cut into question-and-answer chunks 
           "Evidence: a word-for-word quote from the chunk that justifies the labels. 'Quote verified' is checked by code, not by Claude.",
           "Flag: dated views, source text problems, and conflicts with other sources.",
           "",
-          "TABS: Chunks (all 88), Spot check (40 random), Lenses (what each strategy agent would see), Coverage (gaps)."]:
+          "TABS: Chunks (all), Spot check (random sample), Lenses (what each strategy agent would see), Coverage (gaps)."]:
     rd.append([t])
 rd.column_dimensions['A'].width = 140
 # Chunks
 ws = wb.create_sheet("Chunks")
 cols = ["Chunk", "Source", "Words"] + STRATS + ["Topics", "Type", "Horizon", "Asset", "Retrieve", "Evidence quote", "Quote verified", "Flag", "Chunk text"]
-header(ws, cols, [16, 30, 7] + [8]*7 + [30, 13, 12, 12, 9, 50, 9, 40, 100])
+header(ws, cols, [16, 30, 7] + [8]*8 + [30, 13, 12, 12, 9, 50, 9, 40, 100])
 for r in rows:
     ws.append([r['id'], r['source'], r['words']] + r['scores'] + [r['topics'], r['type'], r['horizon'], r['asset'], r['retrieve'], r['evidence'], "yes" if r['verified'] else "NO", r['flag'], r['text']])
 n = ws.max_row
-ws.conditional_formatting.add(f"D2:J{n}", ColorScaleRule(start_type='num', start_value=0, start_color='FFFFFF', end_type='num', end_value=3, end_color='5B9BD5'))
+ws.conditional_formatting.add(f"D2:K{n}", ColorScaleRule(start_type='num', start_value=0, start_color='FFFFFF', end_type='num', end_value=3, end_color='5B9BD5'))
 for row in ws.iter_rows(min_row=2):
-    for c in row: c.alignment = Alignment(vertical='top', wrap_text=(c.column in (14, 19, 21)))
-ws.auto_filter.ref = f"A1:S{n}"
+    for c in row: c.alignment = Alignment(vertical='top', wrap_text=(c.column in (15, 20, 22)))
+ws.auto_filter.ref = f"A1:T{n}"
 # Spot check
 random.seed(7)
-sample = sorted(random.sample(rows, 40), key=lambda r: r['id'])
+pool = [r for r in rows if r['id'] not in EXCLUDE and r['retrieve'] == 'Y']
+sample = sorted(random.sample(pool, min(SAMPLE_N, len(pool))), key=lambda r: r['id'])
 sp = wb.create_sheet("Spot check")
-header(sp, ["Chunk", "Value", "Qual/Gr", "Macro", "Credit", "Event", "Vol", "Thematic", "Topics", "Type", "Retrieve", "Agree? (Y/N)", "Correct label if N", "Chunk text"], [16]+[7]*7+[28, 12, 8, 11, 30, 110])
+header(sp, ["Chunk", "Value", "Qual/Gr", "Macro", "Credit", "Event", "Vol", "Thematic", "Universal", "Topics", "Type", "Asset", "Retrieve", "Agree? (Y/N)", "Correct label if N", "Chunk text"], [16]+[7]*8+[28, 12, 14, 8, 11, 30, 110])
 for r in sample:
-    sp.append([r['id']] + r['scores'] + [r['topics'], r['type'], r['retrieve'], "", "", r['text']])
+    sp.append([r['id']] + r['scores'] + [r['topics'], r['type'], r['asset'], r['retrieve'], "", "", r['text']])
 for row in sp.iter_rows(min_row=2):
-    for c in row: c.alignment = Alignment(vertical='top', wrap_text=(c.column == 14))
-    row[11].fill = PatternFill("solid", fgColor="FFF2CC"); row[12].fill = PatternFill("solid", fgColor="FFF2CC")
+    for c in row: c.alignment = Alignment(vertical='top', wrap_text=(c.column == 16))
+    row[13].fill = PatternFill("solid", fgColor="FFF2CC"); row[14].fill = PatternFill("solid", fgColor="FFF2CC")
 m = sp.max_row
-sp.append([]); sp.append(["Agreement rate", "", "", "", "", "", "", "", "", "", "", f'=IFERROR(COUNTIF(L2:L{m},"Y")/COUNTA(L2:L{m}),"")'])
-sp.cell(sp.max_row, 12).number_format = "0%"
+sp.append([]); sp.append(["Agreement rate"] + [""]*12 + [f'=IFERROR(COUNTIF(N2:N{m},"Y")/COUNTA(N2:N{m}),"")'])
+sp.cell(sp.max_row, 14).number_format = "0%"
 # Lenses
 ln = wb.create_sheet("Lenses")
 header(ln, ["Strategy lens (score >= 2)", "Chunks", "Druckenmiller", "Marks", "Rosenblum", "Also in another lens", "Share of searchable chunks"], [26, 9, 14, 9, 11, 20, 22])

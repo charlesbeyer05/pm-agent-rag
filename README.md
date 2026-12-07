@@ -35,7 +35,7 @@ See `docs/design.md` for why each choice was made and what could fool us.
 | `pipeline/inventory.py` | Build the inventory spreadsheet |
 | `pipeline/chunk.py` | Cut interviews into Q&A chunks with neighbor links |
 | `pipeline/build_review.py` | Check evidence quotes and build the human review spreadsheet |
-| `tags/` | Tag files (pilot: 3 interviews, 88 chunks) |
+| `tags/` | Tag files (pilot: 3 interviews, 88 chunks; v2 = after first spot check) |
 | `data/` | Transcripts go here locally; not committed (see `data/README.md`) |
 
 ## Quick start
@@ -53,5 +53,5 @@ Note: `chunk.py` takes the interviewer labels used in the files (e.g. `TANGEN` f
 ## Status (2026-12-07)
 
 - Done: 34 interviews split and verified; pilot of 3 interviews chunked and tagged (88 chunks, all quotes verified).
-- Waiting: human spot check of 40 pilot chunks (target: 85%+ agreement) before tagging the full library.
+- Spot check 1 (taxonomy v1): 21/40 agreement. Taxonomy v2 adds a Universal lens, trading_technicals, portfolio_management and tighter definitions. Spot check 2 (20 new chunks) pending.
 - Next: embeddings, Qdrant, retrieval with reranking, citation checker, test questions.

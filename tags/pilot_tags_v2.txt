@@ -1,0 +1,89 @@
+# id | V Q M C E Vol T U | topics | type | horizon | asset | retrieve | evidence quote | flag
+Druckenmille-001|0 0 3 0 0 0 0 0|regime_cycle;process_team|market_view|3-6 months|multi-asset|Y|I do macro from the bottom up. So we're listening primarily to companies|dated: Nov 2024
+Druckenmille-002|0 0 3 0 0 0 0 0|regime_cycle|market_view|6-24 months|rates|Y|To me, the Fed's job is to avoid the big, big mistakes.|dated: Nov 2024
+Druckenmille-003|0 0 3 0 0 0 0 1|regime_cycle;psychology|principle|any|rates|Y|once you do forward guidance, you eliminate your optionality.|
+Druckenmille-004|0 0 3 1 0 0 0 0|regime_cycle|market_view|1-2 years|rates|Y|Running deficits with full employment at basically 7% of GDP is a recipe that can't last forever.|dated: Nov 2024
+Druckenmille-005|0 0 3 0 0 0 0 0|regime_cycle;risk|market_view|unknown|rates|Y|my best guess would be a failed auction, but honestly it could be 6 months, it could be six years|dated: Nov 2024
+Druckenmille-006|0 0 3 0 0 0 0 0|valuation;regime_cycle|principle|1-2 years|rates|Y|It can go to nominal GDP.|
+Druckenmille-007|0 0 3 0 0 0 0 0|sizing|market_view|months|rates|Y|I'm like 25% NAV short, uh, 10-year equivalent.|dated: Nov 2024 position
+Druckenmille-008|0 1 2 0 0 0 2 0|regime_cycle|market_view|months|equities|Y|We've never had a bear market start without the leadership narrowing|dated: Nov 2024
+Druckenmille-009|0 1 1 0 0 0 3 0|idea_generation|war_story|2-4 years|equities, commodities|Y|We just went through the whole chain|
+Druckenmille-010|0 1 0 0 0 0 3 0|idea_generation;selling|war_story|2-4 years|equities|Y|I'm not a buy-and-hold guy that holds for 20 years, but I look for two-to-four-year stuff|
+Druckenmille-011|0 1 2 0 0 0 2 1|idea_generation;sizing|principle|2-4 years|any|Y|we will buy something, a meaningful position but not earth-shaking, and then really do the work.|
+Druckenmille-012|1 1 1 0 0 0 1 2|idea_generation;valuation|principle|18-24 months|any|Y|Always try and envision the situation as you see it in 18 to 24 months|
+Druckenmille-013|0 0 1 0 0 0 0 0|career|war_story|n/a|currencies|N|I think he trusted my intuition only because the record started that way.|biography
+Druckenmille-014|0 0 1 0 0 0 1 0|selling;process_team;trading_technicals|principle|2-4 years|equities|Y|I'm a technician, so I usually wait for tops.|
+Druckenmille-015|0 0 1 0 0 0 1 0|selling;trading_technicals|principle|months|equities|Y|You don't. You have an opinion, and, um, you express it|
+Druckenmille-016|0 0 1 0 0 0 0 1|selling;risk;psychology;trading_technicals|principle|any|any|Y|I'm perfectly willing to buy something back higher than I sold it.|
+Druckenmille-017|0 0 1 0 0 0 0 2|psychology|principle|1 year|any|Y|I compete against what I would call the opportunity set.|
+Druckenmille-018|1 1 2 0 0 0 1 2|selling;psychology|principle|any|any|Y|If the reason I bought a stock is no longer the case, I don't care what I paid for it.|
+Druckenmille-019|1 1 1 0 0 0 1 2|selling;psychology;trading_technicals|principle|any|any|Y|I just don't care what I paid for a stock. It's absolutely irrelevant|
+Druckenmille-020|0 0 3 1 0 0 0 0|sizing;portfolio_management;psychology|principle|any|multi-asset|Y|it's better to have five buckets to play in than to play in one.|
+Druckenmille-021|0 0 3 0 0 0 0 2|sizing|principle|any|any|Y|when you have conviction, you should bet really big.|
+Druckenmille-022|0 0 2 0 0 0 0 0|idea_generation|war_story|n/a|currencies|N|he tells me the London housing market is in big trouble|mostly scene-setting
+Druckenmille-023|0 0 3 0 0 0 0 0|idea_generation;regime_cycle|war_story|years|currencies|Y|we were very convinced that there is no way the Bundesbank would let inflation [rise].|
+Druckenmille-024|0 0 3 0 0 0 0 0|sizing;idea_generation|war_story|6 months|currencies|Y|this is a one-way bet. They come along very, very rarely. It's ridiculous doing 100%.|
+Druckenmille-025|0 0 3 0 0 0 0 0|sizing|war_story|days|currencies|Y|by midnight to 1:00 the forwards had blown out.|
+Druckenmille-026|0 0 3 0 0 0 0 0|idea_generation|war_story|months|multi-asset|Y|So I bought gilts, I bought British stocks.|
+Druckenmille-027|0 0 3 0 0 0 2 2|sizing;idea_generation;risk|principle|any|any|Y|it's not whether you're right or wrong, it's how much you make when you're right and how much you lose when you're wrong.|
+Druckenmille-028|0 0 2 0 0 0 0 0|career|war_story|n/a|currencies|N|it was just another, another victim of the Deutsche Mark.|little content
+Druckenmille-029|0 0 3 0 0 0 0 0|selling;sizing|war_story|1-2 years|rates|Y|I regret deeply not holding that position.|
+Druckenmille-030|0 0 1 0 0 0 1 1|process_team|principle|n/a|any|Y|if you could find an intuitive investor who's using AI and other things to supplement|
+Druckenmille-031|0 0 1 0 0 0 2 0|psychology;risk;regime_cycle|war_story|months|equities|Y|this was a real emotional, really dumb move.|
+Druckenmille-032|0 0 3 0 0 0 0 0|regime_cycle;idea_generation;psychology|war_story|1 year|multi-asset|Y|the dollar is up, interest rates are up, and oil is up: three death knells for markets|
+Druckenmille-033|0 0 3 0 0 0 0 0|sizing;idea_generation;psychology|war_story|1 year|rates|Y|It was the fact that I was away for four months, had a clean slate, had a clear head|
+Druckenmille-034|0 0 1 0 0 0 0 0|process_team|small_talk|n/a|any|N|I immediately go to the Bloomberg.|
+Druckenmille-035|0 0 0 0 0 0 0 0|career|small_talk|n/a|any|N|as soon as I see Japan.|
+Druckenmille-036|0 0 1 0 0 0 0 2|career;process_team;psychology|principle|n/a|any|Y|an analyst skill set in our business is completely different than a portfolio manager skill set.|
+Marks-001|0 0 0 0 0 0 0 0|career|biography|n/a|any|N|I decided to become an accountant.|
+Marks-002|0 0 0 0 0 0 0 0|career|biography|n/a|any|N|very left-brain, logical, literal, mathematical.|
+Marks-003|2 1 0 3 0 0 0 2|risk;process_team;regime_cycle|principle|long term|credit|Y|number one, risk control.|
+Marks-004|1 0 1 2 0 0 0 1|regime_cycle;process_team|principle|long term|any|Y|I would say they're not right consistently enough to follow.|contradicts Druckenmiller on macro forecasting (condition: credit/value vs macro trading)
+Marks-005|1 0 0 0 0 0 0 3|psychology;risk|principle|any|any|Y|the more I understand the limits on knowledge, the more convinced I am.|
+Marks-006|1 0 0 0 0 0 0 3|psychology;process_team|principle|any|any|Y|you can't tell the quality of a decision from the outcome.|
+Marks-007|1 0 0 0 0 0 0 3|psychology|principle|career|any|Y|if you have enough aggressiveness at the right time, you don't need much skill.|
+Marks-008|2 0 1 2 0 0 0 2|regime_cycle;psychology|principle|cycle|any|Y|regression toward the mean, or the correction, uh, of, uh, excesses, is much more dependable|
+Marks-009|2 0 2 2 0 0 0 2|regime_cycle|principle|cycle|any|Y|The answer is that people go to excess.|
+Marks-010|2 0 2 2 0 0 0 2|regime_cycle;valuation|principle|cycle|any|Y|when the market is crazy high or crazy low, I think we can, uh, make a profitable, uh, forecast.|
+Marks-011|1 0 1 1 0 0 0 0|regime_cycle|market_view|now|equities|Y|I think we're in the middle ground.|dated: Jun 2024
+Marks-012|2 0 1 0 0 0 0 1|valuation;regime_cycle|principle|1 year|equities|Y|we've seen markets that were overpriced become more overpriced.|contains dated figures (P/E 21, Jun 2024)
+Marks-013|1 0 0 0 0 0 1 0|regime_cycle|market_view|now|equities|Y|most bubbles do surround something that's new|dated: Jun 2024
+Marks-014|2 0 0 2 0 0 0 2|risk|principle|any|any|Y|risk you're aware of, risk you can analyze, risk you can diversify, and risk you're highly paid to take.|
+Marks-015|1 0 0 0 0 0 0 3|risk|principle|any|any|Y|risk means more things can happen than will happen.|
+Marks-016|0 0 2 0 0 0 0 0|regime_cycle|market_view|months|rates|Y|I described it as Goldilocks thinking.|dated: Jun 2024
+Marks-017|0 0 1 0 0 0 0 0|regime_cycle|market_view|months|equities|Y|the market is still governed by optimists.|dated: Jun 2024
+Marks-018|1 0 0 3 0 0 0 0|risk;process_team|principle|any|credit|Y|I think that, that risk control is everybody's responsibility.|
+Marks-019|0 0 1 1 0 0 0 0|regime_cycle|market_view|n/a|rates|Y|negative rates were not a market phenomenon; they were, uh, administered by the central banks.|
+Marks-020|1 0 0 3 0 0 0 1|risk;portfolio_management|principle|long term|credit|Y|if we avoid the losers, the winners take care of themselves.|
+Marks-021|1 0 0 0 0 0 0 3|psychology;sizing|principle|any|any|Y|assessing probabilities is very, very important, uh, structuring your bet|
+Marks-022|0 0 0 2 0 0 0 1|risk|principle|any|credit|Y|the intelligent bearing of risk for profit|
+Marks-023|2 0 0 1 0 0 0 2|valuation;sizing|principle|any|any|Y|Sometimes the payoff is better for investing in the team that will probably lose|
+Marks-024|3 0 0 2 0 0 0 2|idea_generation;valuation;psychology|principle|any|any|Y|The big money is made by betting on the things they hate, which as a result are cheap, if you're right.|
+Marks-025|2 0 0 0 0 0 0 3|psychology|principle|any|any|Y|you have to dare to look wrong|
+Marks-026|1 0 0 3 0 0 0 0|psychology;process_team|war_story|weeks|credit|Y|650 million a week on average for 15 weeks|
+Marks-027|1 0 0 0 0 0 0 3|psychology|principle|career|any|Y|after you do it a few times, you kind of... it's kind of like muscle memory.|
+Marks-028|2 0 1 2 0 0 0 2|regime_cycle;psychology|principle|cycle|any|Y|how uniformly are they held, how strongly are they held, how self-satisfied are the people who are holding them.|
+Marks-029|1 0 0 0 0 0 0 3|psychology;regime_cycle|principle|any|any|Y|the enemy of knowledge is not ignorance, it's the illusion of knowledge.|
+Marks-030|1 0 1 2 0 0 0 1|regime_cycle;process_team|principle|cycle|any|Y|the markets were acting in a carefree, non-risk-conscious manner, which to me is the most dangerous thing.|
+Marks-031|0 0 0 0 0 0 0 0|career|small_talk|n/a|any|N|I would call myself an observer|
+Marks-032|1 0 0 0 0 0 0 3|psychology;career|principle|career|any|Y|if you're right 60% or 70% of the time, you, you'll be the smartest man in the world.|
+Rosenblum-001|0 0 0 0 0 0 0 0|career|biography|n/a|any|N|I took my best investment idea and cold-emailed analysts at one hundred funds.|
+Rosenblum-002|0 0 0 0 0 0 0 0|career|biography|n/a|any|N|That's what led to the founding of Bonsai.|
+Rosenblum-003|0 1 0 0 0 0 0 0|career|principle|n/a|equities|N|My advice would be not to pursue operating experience just to become a better investor.|career only
+Rosenblum-004|1 3 0 0 0 0 0 0|idea_generation|principle|long term|equities|Y|If a company fits a recognizable pattern ex ante, it cannot be one of the greatest winners.|
+Rosenblum-005|1 2 0 0 0 0 0 1|idea_generation|principle|long term|equities|Y|my investment criteria play a role more like tuning an antenna.|
+Rosenblum-006|0 0 0 0 0 0 0 0|career;psychology|biography|n/a|any|N|you need to have a radical belief in yourself.|
+Rosenblum-007|2 3 0 0 0 0 0 0|valuation;idea_generation|principle|long term|equities|Y|You cannot make a great long-term investment in a bad business.|
+Rosenblum-008|3 2 0 0 0 0 0 0|valuation|principle|long term|equities|Y|That was an early lesson: price matters.|
+Rosenblum-009|2 2 0 0 0 0 0 1|idea_generation;selling|principle|long term|equities|Y|once everyone brings a scale to class, your advantage is gone.|
+Rosenblum-010|0 0 0 0 0 0 0 1|process_team;psychology|principle|any|any|Y|I journal primarily to maintain truth, because our minds rewrite history to flatter ourselves|
+Rosenblum-011|2 3 1 0 0 0 1 0|idea_generation;valuation|stock_pitch|long term|equities|Y|Interest rates rose sharply, and high-multiple tech stocks like Wise were down 70% or more.|dated pitch: Fall 2025
+Rosenblum-012|0 3 0 0 0 0 1 0|idea_generation|stock_pitch|long term|equities|Y|Effectively, Wise built an alternative to SWIFT|dated pitch: Fall 2025
+Rosenblum-013|1 3 0 0 0 0 0 0|idea_generation|stock_pitch|long term|equities|Y|in the beverage market, distribution is hard to disrupt|dated pitch: Fall 2025
+Rosenblum-014|1 2 0 0 1 0 0 0|idea_generation|stock_pitch|1-3 years|equities|Y|These improvements were not priced in after the deal was announced.|dated pitch: Fall 2025
+Rosenblum-015|1 2 0 0 0 0 0 0|risk;selling|stock_pitch|long term|equities|Y|If data eventually showed that mixers were structurally declining or losing cultural relevance, I would revisit the thesis.|dated pitch: Fall 2025
+Rosenblum-016|1 3 0 0 0 0 0 0|valuation|principle|long term|equities|Y|I'd rather use conservative underwriting and be positively surprised.|SOURCE GAP: text missing mid-sentence ("realize that That way")
+Rosenblum-017|1 2 0 0 0 0 0 0|process_team|principle|any|equities|Y|I am more skeptical when Buffett is used as a tool for people to get what they want|
+Rosenblum-018|2 3 0 0 0 0 0 0|valuation|principle|long term|equities|Y|Exponential functions trump linear ones.|
+Rosenblum-019|0 0 0 0 0 0 0 0|career|principle|n/a|any|N|the hurdle rate is often underappreciated because it protects the investor from paying for beta unnecessarily.|fund-business topic; SOURCE GAP: text missing ("When I ran the numbers, From first principles")
+Rosenblum-020|0 0 0 0 0 0 0 0|career;psychology|small_talk|n/a|any|N|Curiosity is the compass that leads you there.|
