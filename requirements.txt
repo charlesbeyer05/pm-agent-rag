@@ -1,0 +1,4 @@
+python-docx
+openpyxl
+pyyaml
+# next stage (not used yet): qdrant-client, voyageai, anthropic, rank-bm25, arize-phoenix

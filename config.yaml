@@ -1,0 +1,29 @@
+# Pipeline settings. Change values here, not in the code.
+chunking:
+  min_words: 120              # exchanges shorter than this merge into the next one
+  max_words: 650              # longer answers split at a paragraph break
+  split_overlap_sentences: 2  # sentences repeated at the start of a split answer's next part
+
+tagging:
+  taxonomy_file: taxonomy.yaml
+  lens_threshold: 2           # a chunk joins a strategy lens when its score is >= this (scores run 0-3)
+  require_verified_quote: true
+
+retrieval:
+  candidates: 50              # stage 1: hybrid search (vectors + BM25 keywords + lens filters)
+  rerank_keep: 8              # stage 2: reranker keeps this many
+  max_chunks_per_speaker: 3   # applied AFTER reranking so the reranker can't undo diversity
+  neighbor_expansion: true    # attach prev/next chunk as context (never ranked, counted or separately cited)
+  neighbor_requires_shared_topic: true
+
+citations:
+  sentence_labels: [sourced, inference, not_in_library]
+  support_check: true         # second model pass: does each cited passage actually support its sentence?
+
+evaluation:
+  ladder: [keyword_only, vectors_only, hybrid, hybrid_plus_rerank]
+  top_k: 5
+  targets:
+    citation_coverage: 1.00
+    citation_support: 0.95
+    repeated_text_in_context: 0

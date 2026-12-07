@@ -1,0 +1,44 @@
+# Label menu, version 1 (2026-12-06). Change the version when labels are added or redefined;
+# older chunks then get re-tagged against the new menu so nothing silently misses a new label.
+version: 1
+
+strategies:          # each chunk gets a 0-3 score for every strategy
+  - value
+  - quality_growth
+  - macro
+  - credit
+  - event_activist
+  - volatility
+  - thematic
+score_meaning:
+  0: not relevant
+  1: touches it
+  2: clearly relevant (joins that strategy's lens)
+  3: core material
+
+topics:              # multi-label
+  - idea_generation
+  - valuation
+  - sizing
+  - selling
+  - risk
+  - portfolio_construction
+  - psychology
+  - process_team
+  - regime_cycle
+  - career
+
+types:
+  principle: a reusable rule or way of thinking
+  war_story: a specific past trade or episode
+  market_view: an opinion tied to its date; never served as current advice
+  stock_pitch: a dated single-name thesis; use as a method example
+  biography: background; stored but not searchable
+  small_talk: stored but not searchable
+
+conditions:          # what lets two "contradicting" views both be right
+  - horizon
+  - asset_class
+
+required_per_chunk:
+  - evidence_quote   # must appear word for word in the chunk; checked by code

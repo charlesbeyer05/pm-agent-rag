@@ -1,0 +1,7 @@
+# Interview transcripts are third-party published content: keep them out of git.
+data/*
+!data/README.md
+*.xlsx
+__pycache__/
+.env
+.venv/
