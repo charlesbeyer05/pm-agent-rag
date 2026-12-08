@@ -2,10 +2,10 @@
 
 library:
   # Root of the research library on each person's machine. If the folder is renamed, change only this line.
-  root: "~/Downloads/pm_agent_training_data"
+  root: "~/Downloads/full_research_library"
   sources:                    # one subfolder per source type, each with its own chunker
-    interviews:  {folder: "01 Interviews",      chunker: qa_exchange}
-    letters:     {folder: "02 Letters",         chunker: letter_section}
+    interviews:  {folder: "Interviews split 2026-12-06", chunker: qa_exchange}
+    letters:     {folder: "Investor letters 2026-12-07", chunker: letter_section}
     textbooks:   {folder: "03 Textbooks",       chunker: book_section, niche_subfolders: true}
     papers:      {folder: "04 Academic papers", chunker: paper_section, niche_subfolders: true}
 
@@ -14,6 +14,7 @@ chunking:
   min_words: 120              # exchanges shorter than this merge into the next one
   max_words: 650              # longer answers split at a paragraph break
   split_overlap_sentences: 2  # sentences repeated at the start of a split answer's next part
+  interviewer_labels: [TANGEN, "G&D", Bouzali, Narrator, Raj Mahajan, LIU, RITHOLTZ, Barry Ritholtz, ANNOUNCER]
 
 tagging:
   taxonomy_file: taxonomy.yaml

@@ -1,40 +1,40 @@
 # id | V Q M C E Vol T | topics | type | horizon | asset | retrieve | evidence quote | flag
-Druckenmille-001|0 0 3 0 0 0 0|regime_cycle;process_team|market_view|3-6 months|multi-asset|Y|I do macro from the bottom up. So we're listening primarily to companies|dated: Nov 2024
-Druckenmille-002|0 0 3 0 0 0 0|regime_cycle|market_view|6-24 months|rates|Y|To me, the Fed's job is to avoid the big, big mistakes.|dated: Nov 2024
-Druckenmille-003|0 0 3 0 0 0 0|regime_cycle;psychology|principle|any|rates|Y|once you do forward guidance, you eliminate your optionality.|
-Druckenmille-004|0 0 3 1 0 0 0|regime_cycle|market_view|1-2 years|rates|Y|Running deficits with full employment at basically 7% of GDP is a recipe that can't last forever.|dated: Nov 2024
-Druckenmille-005|0 0 3 0 0 0 0|regime_cycle;risk|market_view|unknown|rates|Y|my best guess would be a failed auction, but honestly it could be 6 months, it could be six years|dated: Nov 2024
-Druckenmille-006|0 0 3 0 0 0 0|valuation;regime_cycle|principle|1-2 years|rates|Y|It can go to nominal GDP.|
-Druckenmille-007|0 0 3 0 0 0 0|sizing|market_view|months|rates|Y|I'm like 25% NAV short, uh, 10-year equivalent.|dated: Nov 2024 position
-Druckenmille-008|0 1 2 0 0 0 2|regime_cycle|market_view|months|equities|Y|We've never had a bear market start without the leadership narrowing|dated: Nov 2024
-Druckenmille-009|0 1 1 0 0 0 3|idea_generation|war_story|2-4 years|equities|Y|We just went through the whole chain|
-Druckenmille-010|0 1 0 0 0 0 3|idea_generation;selling|war_story|2-4 years|equities|Y|I'm not a buy-and-hold guy that holds for 20 years, but I look for two-to-four-year stuff|
-Druckenmille-011|0 1 2 0 0 0 2|idea_generation;sizing|principle|2-4 years|any|Y|we will buy something, a meaningful position but not earth-shaking, and then really do the work.|
-Druckenmille-012|1 1 2 0 0 0 1|idea_generation;valuation|principle|18-24 months|any|Y|Always try and envision the situation as you see it in 18 to 24 months|
-Druckenmille-013|0 0 1 0 0 0 0|career|war_story|n/a|currencies|N|I think he trusted my intuition only because the record started that way.|biography
-Druckenmille-014|0 0 1 0 0 0 1|selling;process_team|principle|2-4 years|equities|Y|I'm a technician, so I usually wait for tops.|
-Druckenmille-015|0 0 1 0 0 0 1|selling|principle|months|equities|Y|You don't. You have an opinion, and, um, you express it|
-Druckenmille-016|0 0 1 0 0 0 0|selling;risk;psychology|principle|any|any|Y|I'm perfectly willing to buy something back higher than I sold it.|
-Druckenmille-017|0 0 1 0 0 0 0|psychology|principle|1 year|any|Y|I compete against what I would call the opportunity set.|
-Druckenmille-018|1 1 2 0 0 0 1|selling;psychology|principle|any|any|Y|If the reason I bought a stock is no longer the case, I don't care what I paid for it.|
-Druckenmille-019|1 1 1 0 0 0 1|selling;psychology|principle|any|any|Y|I just don't care what I paid for a stock. It's absolutely irrelevant|
-Druckenmille-020|0 0 3 1 0 0 0|sizing;portfolio_construction;psychology|principle|any|multi-asset|Y|it's better to have five buckets to play in than to play in one.|
-Druckenmille-021|0 0 3 0 0 0 0|sizing|principle|any|any|Y|when you have conviction, you should bet really big.|
-Druckenmille-022|0 0 2 0 0 0 0|idea_generation|war_story|n/a|currencies|N|he tells me the London housing market is in big trouble|mostly scene-setting
-Druckenmille-023|0 0 3 0 0 0 0|idea_generation;regime_cycle|war_story|years|currencies|Y|we were very convinced that there is no way the Bundesbank would let inflation [rise].|
-Druckenmille-024|0 0 3 0 0 0 0|sizing;idea_generation|war_story|6 months|currencies|Y|this is a one-way bet. They come along very, very rarely. It's ridiculous doing 100%.|
-Druckenmille-025|0 0 3 0 0 0 0|sizing|war_story|days|currencies|Y|by midnight to 1:00 the forwards had blown out.|
-Druckenmille-026|0 0 3 0 0 0 0|idea_generation|war_story|months|multi-asset|Y|So I bought gilts, I bought British stocks.|
-Druckenmille-027|0 0 3 0 0 0 1|sizing;idea_generation;risk|principle|any|any|Y|it's not whether you're right or wrong, it's how much you make when you're right and how much you lose when you're wrong.|
-Druckenmille-028|0 0 2 0 0 0 0|career|war_story|n/a|currencies|N|it was just another, another victim of the Deutsche Mark.|little content
-Druckenmille-029|0 0 3 0 0 0 0|selling;sizing|war_story|1-2 years|rates|Y|I regret deeply not holding that position.|
-Druckenmille-030|0 0 1 0 0 0 1|process_team|principle|n/a|any|Y|if you could find an intuitive investor who's using AI and other things to supplement|
-Druckenmille-031|0 0 1 0 0 0 2|psychology;risk|war_story|months|equities|Y|this was a real emotional, really dumb move.|
-Druckenmille-032|0 0 3 0 0 0 0|regime_cycle;idea_generation;psychology|war_story|1 year|multi-asset|Y|the dollar is up, interest rates are up, and oil is up: three death knells for markets|
-Druckenmille-033|0 0 3 0 0 0 0|sizing;idea_generation;psychology|war_story|1 year|rates|Y|It was the fact that I was away for four months, had a clean slate, had a clear head|
-Druckenmille-034|0 0 1 0 0 0 0|process_team|small_talk|n/a|any|N|I immediately go to the Bloomberg.|
-Druckenmille-035|0 0 0 0 0 0 0|career|small_talk|n/a|any|N|as soon as I see Japan.|
-Druckenmille-036|0 0 1 0 0 0 0|career;process_team|principle|n/a|any|Y|an analyst skill set in our business is completely different than a portfolio manager skill set.|
+Druckenmille-IGC-001|0 0 3 0 0 0 0|regime_cycle;process_team|market_view|3-6 months|multi-asset|Y|I do macro from the bottom up. So we're listening primarily to companies|dated: Nov 2024
+Druckenmille-IGC-002|0 0 3 0 0 0 0|regime_cycle|market_view|6-24 months|rates|Y|To me, the Fed's job is to avoid the big, big mistakes.|dated: Nov 2024
+Druckenmille-IGC-003|0 0 3 0 0 0 0|regime_cycle;psychology|principle|any|rates|Y|once you do forward guidance, you eliminate your optionality.|
+Druckenmille-IGC-004|0 0 3 1 0 0 0|regime_cycle|market_view|1-2 years|rates|Y|Running deficits with full employment at basically 7% of GDP is a recipe that can't last forever.|dated: Nov 2024
+Druckenmille-IGC-005|0 0 3 0 0 0 0|regime_cycle;risk|market_view|unknown|rates|Y|my best guess would be a failed auction, but honestly it could be 6 months, it could be six years|dated: Nov 2024
+Druckenmille-IGC-006|0 0 3 0 0 0 0|valuation;regime_cycle|principle|1-2 years|rates|Y|It can go to nominal GDP.|
+Druckenmille-IGC-007|0 0 3 0 0 0 0|sizing|market_view|months|rates|Y|I'm like 25% NAV short, uh, 10-year equivalent.|dated: Nov 2024 position
+Druckenmille-IGC-008|0 1 2 0 0 0 2|regime_cycle|market_view|months|equities|Y|We've never had a bear market start without the leadership narrowing|dated: Nov 2024
+Druckenmille-IGC-009|0 1 1 0 0 0 3|idea_generation|war_story|2-4 years|equities|Y|We just went through the whole chain|
+Druckenmille-IGC-010|0 1 0 0 0 0 3|idea_generation;selling|war_story|2-4 years|equities|Y|I'm not a buy-and-hold guy that holds for 20 years, but I look for two-to-four-year stuff|
+Druckenmille-IGC-011|0 1 2 0 0 0 2|idea_generation;sizing|principle|2-4 years|any|Y|we will buy something, a meaningful position but not earth-shaking, and then really do the work.|
+Druckenmille-IGC-012|1 1 2 0 0 0 1|idea_generation;valuation|principle|18-24 months|any|Y|Always try and envision the situation as you see it in 18 to 24 months|
+Druckenmille-IGC-013|0 0 1 0 0 0 0|career|war_story|n/a|currencies|N|I think he trusted my intuition only because the record started that way.|biography
+Druckenmille-IGC-014|0 0 1 0 0 0 1|selling;process_team|principle|2-4 years|equities|Y|I'm a technician, so I usually wait for tops.|
+Druckenmille-IGC-015|0 0 1 0 0 0 1|selling|principle|months|equities|Y|You don't. You have an opinion, and, um, you express it|
+Druckenmille-IGC-016|0 0 1 0 0 0 0|selling;risk;psychology|principle|any|any|Y|I'm perfectly willing to buy something back higher than I sold it.|
+Druckenmille-IGC-017|0 0 1 0 0 0 0|psychology|principle|1 year|any|Y|I compete against what I would call the opportunity set.|
+Druckenmille-IGC-018|1 1 2 0 0 0 1|selling;psychology|principle|any|any|Y|If the reason I bought a stock is no longer the case, I don't care what I paid for it.|
+Druckenmille-IGC-019|1 1 1 0 0 0 1|selling;psychology|principle|any|any|Y|I just don't care what I paid for a stock. It's absolutely irrelevant|
+Druckenmille-IGC-020|0 0 3 1 0 0 0|sizing;portfolio_construction;psychology|principle|any|multi-asset|Y|it's better to have five buckets to play in than to play in one.|
+Druckenmille-IGC-021|0 0 3 0 0 0 0|sizing|principle|any|any|Y|when you have conviction, you should bet really big.|
+Druckenmille-IGC-022|0 0 2 0 0 0 0|idea_generation|war_story|n/a|currencies|N|he tells me the London housing market is in big trouble|mostly scene-setting
+Druckenmille-IGC-023|0 0 3 0 0 0 0|idea_generation;regime_cycle|war_story|years|currencies|Y|we were very convinced that there is no way the Bundesbank would let inflation [rise].|
+Druckenmille-IGC-024|0 0 3 0 0 0 0|sizing;idea_generation|war_story|6 months|currencies|Y|this is a one-way bet. They come along very, very rarely. It's ridiculous doing 100%.|
+Druckenmille-IGC-025|0 0 3 0 0 0 0|sizing|war_story|days|currencies|Y|by midnight to 1:00 the forwards had blown out.|
+Druckenmille-IGC-026|0 0 3 0 0 0 0|idea_generation|war_story|months|multi-asset|Y|So I bought gilts, I bought British stocks.|
+Druckenmille-IGC-027|0 0 3 0 0 0 1|sizing;idea_generation;risk|principle|any|any|Y|it's not whether you're right or wrong, it's how much you make when you're right and how much you lose when you're wrong.|
+Druckenmille-IGC-028|0 0 2 0 0 0 0|career|war_story|n/a|currencies|N|it was just another, another victim of the Deutsche Mark.|little content
+Druckenmille-IGC-029|0 0 3 0 0 0 0|selling;sizing|war_story|1-2 years|rates|Y|I regret deeply not holding that position.|
+Druckenmille-IGC-030|0 0 1 0 0 0 1|process_team|principle|n/a|any|Y|if you could find an intuitive investor who's using AI and other things to supplement|
+Druckenmille-IGC-031|0 0 1 0 0 0 2|psychology;risk|war_story|months|equities|Y|this was a real emotional, really dumb move.|
+Druckenmille-IGC-032|0 0 3 0 0 0 0|regime_cycle;idea_generation;psychology|war_story|1 year|multi-asset|Y|the dollar is up, interest rates are up, and oil is up: three death knells for markets|
+Druckenmille-IGC-033|0 0 3 0 0 0 0|sizing;idea_generation;psychology|war_story|1 year|rates|Y|It was the fact that I was away for four months, had a clean slate, had a clear head|
+Druckenmille-IGC-034|0 0 1 0 0 0 0|process_team|small_talk|n/a|any|N|I immediately go to the Bloomberg.|
+Druckenmille-IGC-035|0 0 0 0 0 0 0|career|small_talk|n/a|any|N|as soon as I see Japan.|
+Druckenmille-IGC-036|0 0 1 0 0 0 0|career;process_team|principle|n/a|any|Y|an analyst skill set in our business is completely different than a portfolio manager skill set.|
 Marks-001|0 0 0 0 0 0 0|career|biography|n/a|any|N|I decided to become an accountant.|
 Marks-002|0 0 0 0 0 0 0|career|biography|n/a|any|N|very left-brain, logical, literal, mathematical.|
 Marks-003|2 1 0 3 0 0 0|risk;process_team;regime_cycle|principle|long term|credit|Y|number one, risk control.|

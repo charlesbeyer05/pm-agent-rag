@@ -57,3 +57,15 @@ Note: `chunk.py` takes the interviewer labels used in the files (e.g. `TANGEN` f
 - Spot check 1 (taxonomy v1): 21/40 agreement. Taxonomy v2 adds a Universal lens, trading_technicals, portfolio_management and tighter definitions. Spot check 2 (20 new chunks) pending.
 - Library: 34 interviews and 74 investor letters collected; textbooks and academic papers to come.
 - Next: letter chunker (boilerplate removal), embeddings, Qdrant, retrieval with reranking, citation checker, test questions.
+
+## First test: ask the 34 interviews one question
+
+```
+git checkout first-question-test
+pip install -r requirements.txt
+python pipeline/chunk.py chunks_all34.json                      # 866 chunks from library.root in config.yaml
+python pipeline/ask.py chunks_all34.json "When should you sell a position?"            # search only, no key
+python pipeline/ask.py chunks_all34.json "When should you sell a position?" --answer   # + cited answer from Claude
+```
+`--answer` needs Claude API credentials: `ant auth login` (or set ANTHROPIC_API_KEY).
+This is keyword search only (rung 1 of the eval ladder): no vectors, tags, reranker or Qdrant yet.
