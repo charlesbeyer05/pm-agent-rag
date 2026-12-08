@@ -1,7 +1,8 @@
 # pm-agent-rag
 
-A retrieval pipeline that lets a Portfolio Manager agent answer from a library of investor interviews
-(Druckenmiller, Marks, Griffin, Ackman, Graham & Doddsville and others), with every statement cited.
+A retrieval pipeline over one research library (investor interviews, investor letters, textbooks and academic papers)
+that serves a Portfolio Manager agent and its specialist subagents, with every statement cited.
+Each agent searches the same library with its own profile (see `config.yaml` > `agents`).
 
 The agent should advise from what these investors actually said, not from Claude's general knowledge,
 and it should show where sources disagree instead of averaging them.
@@ -50,8 +51,9 @@ Note: `chunk.py` takes the interviewer labels used in the files (e.g. `TANGEN` f
 `G&D` for Graham & Doddsville). Masters in Business files need extra handling: three of them mark turns as
 `[Speaker Changed]` instead of by name.
 
-## Status (2026-12-07)
+## Status (2026-12-08)
 
 - Done: 34 interviews split and verified; pilot of 3 interviews chunked and tagged (88 chunks, all quotes verified).
 - Spot check 1 (taxonomy v1): 21/40 agreement. Taxonomy v2 adds a Universal lens, trading_technicals, portfolio_management and tighter definitions. Spot check 2 (20 new chunks) pending.
-- Next: embeddings, Qdrant, retrieval with reranking, citation checker, test questions.
+- Library: 34 interviews and 74 investor letters collected; textbooks and academic papers to come.
+- Next: letter chunker (boilerplate removal), embeddings, Qdrant, retrieval with reranking, citation checker, test questions.
