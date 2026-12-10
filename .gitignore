@@ -5,3 +5,7 @@ data/*
 __pycache__/
 .env
 .venv/
+chunks_*.json
+
+# Agent memory files stay on your machine
+agent/memory/store/

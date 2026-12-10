@@ -73,3 +73,46 @@ Each section says what we chose, why, and what could fool us.
 - About 25 test questions with known correct chunks.
 - Ladder: keyword only, vectors only, hybrid, hybrid + rerank. A layer stays only if it raises the top-5 hit rate.
 - Targets: citation coverage 100%, citation support 95%+, repeated text in context 0.
+
+## Research library layout (added 2026-12-08)
+
+One library, four source types, each in its own subfolder with its own chunker:
+
+| Folder | Chunked by | Notes |
+|---|---|---|
+| `01 Interviews` | question + answer | 34 files; war stories get case fields (trigger, variant view, catalyst, sizing, exit) |
+| `02 Letters` | section heading | 74 letters; strip repeated disclaimers and performance tables (~10% of words), rejoin PDF line wraps, drop chart axis labels |
+| `03 Textbooks/<niche>` | chapter > section | Formulas often extract badly from PDFs; flag sections where math is lost instead of chunking garbage |
+| `04 Academic papers/<niche>` | paper section (abstract, data, method, results, robustness) | Header must carry sample period, data source, method, replication status |
+
+The root folder path lives in `config.yaml` (`library.root`). Renaming the folder means editing that one line.
+Today the local folder is `pm_agent_training_data`, with interviews in `Interviews split 2026-12-06` and letters in
+`Investor letters 2026-12-07`; moving them into the numbered subfolders is optional and only needs `library.sources` updated.
+
+## Agents and search profiles (added 2026-12-08)
+
+Every agent searches the same index. What differs is which strategy lenses it sees and how much each source type counts
+(`config.yaml` > `agents`).
+
+- **PM agent** sees everything but is practitioner-first: interviews and letters at full weight, textbooks and papers
+  at 0.6, and at most 2 academic passages among the 8 it reads. It should sound like a PM, with academic backing in
+  the background.
+- **Specialist agents** (Macro Strategist, Fundamental Analyst) flip that: textbooks and papers weighted up, interviews down,
+  and they only see their own lenses plus Universal.
+- **Thesis Architect** leans on war stories and pitches (how ideas started). **Devil's Advocate** leans on risk, selling and
+  cycle material.
+- **Data Analyst** (new) searches only textbooks and papers in econometrics, statistics, empirical finance and quant methods.
+  For every paper it cites, it must state the sample period, the data source and whether the result has been replicated,
+  and it runs every number in code rather than estimating in prose.
+
+How the weights work: after reranking, each passage's score is multiplied by its source weight, then caps are applied.
+Weights are starting guesses. Each agent gets its own test questions, and a weight stays only if it raises that agent's hit rate.
+
+**Could fool us:**
+- **Weights hide gaps.** If the PM agent caps academics at 2, it can't tell whether the academic evidence disagrees with the
+  practitioners. Fix: the citation checker flags any answer where a capped-out academic passage scored higher than a kept one.
+- **Replication status is often unknown.** Many finance anomalies fail to replicate out of sample. "Unknown" must be shown,
+  never treated as "replicated".
+- **Sample period drives results.** A factor tested 1963-1990 may not hold after its publication. The Data Analyst states
+  the period and whether the result held up after the paper came out.
+- **Textbook math.** PDF extraction often mangles formulas; those sections are flagged and the agent is told the formula is missing.

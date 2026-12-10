@@ -1,15 +1,17 @@
-# Label menu, version 1 (2026-12-06). Change the version when labels are added or redefined;
+# Label menu, version 2 (2026-12-07). v2 changes came from the first human spot check (21/40 agreement).
+# Label menu history: v1 2026-12-06. Change the version when labels are added or redefined;
 # older chunks then get re-tagged against the new menu so nothing silently misses a new label.
-version: 1
+version: 2
 
 strategies:          # each chunk gets a 0-3 score for every strategy
   - value
   - quality_growth
   - macro
   - credit
-  - event_activist
+  - event_driven     # CORPORATE events: M&A, spin-offs, activism, restructurings. Market crises and bubbles go under topic regime_cycle.
   - volatility
   - thematic
+  - universal        # v2: applies to any strategy as is (decision-making, psychology, risk philosophy)
 score_meaning:
   0: not relevant
   1: touches it
@@ -22,10 +24,11 @@ topics:              # multi-label
   - sizing
   - selling
   - risk
-  - portfolio_construction
+  - portfolio_management   # v2 (was portfolio_construction): construction, cross-asset allocation, leverage, concentration
   - psychology
   - process_team
   - regime_cycle
+  - trading_technicals     # v2: price action, tops, re-entry levels, support/resistance; a signal and a vehicle for expressing a view, not a view itself
   - career
 
 types:
@@ -37,8 +40,11 @@ types:
   small_talk: stored but not searchable
 
 conditions:          # what lets two "contradicting" views both be right
-  - horizon
-  - asset_class
+  horizon: free text (e.g. "3-6 months", "2-4 years", "long term")
+  asset_class: [equities, rates, credit, fx, commodities, multi-asset, any]
+  # rates = government bonds, the curve, Fed path, Treasury auctions (no default risk priced)
+  # credit = corporate / private debt where default risk and spreads drive returns
+  # Rates and commodities stay inside the Macro lens; filter by asset_class instead of adding lenses.
 
 required_per_chunk:
   - evidence_quote   # must appear word for word in the chunk; checked by code

@@ -1,0 +1,12 @@
+# Test questions. Placeholders: replace with questions a PM would actually ask.
+# expected_sources = chunk IDs (or speakers) that a good search should find. Fill in after reading the library.
+questions:
+  - id: q01
+    text: When should you sell a position?
+    expected_sources: []
+  - id: q02
+    text: How do you size a position when you have high conviction?
+    expected_sources: []
+  - id: q03
+    text: How do you know if a cheap stock is a value trap?
+    expected_sources: []
