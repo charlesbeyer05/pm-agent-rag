@@ -1,0 +1,12 @@
+# Taxonomy v2 tags for 10 passages from interviews outside the pilot (tagged by Claude in-thread, 2026-12-10)
+# id | V Q M C E Vol T U | topics | type | horizon | asset | retrieve | evidence quote | flag
+Kothari-013|1 1 0 0 0 0 0 2|idea_generation;process_team|principle|any|equities|Y|The signal is only when the bullish person is bearish and the bearish person is bullish.|
+Balyasny-033|0 1 0 0 1 0 3 0|idea_generation;regime_cycle|market_view|5-20 years|equities|Y|So I think there’s a lot of alpha to be gained in figuring that out.|dated: 2025; speaker labels inferred; answer cut off mid-sentence; question is a fragment
+DillonHubb-017|1 0 0 0 0 0 0 2|process_team;psychology|principle|any|equities|Y|cut the screen off and worry a little bit less about stock prices on a given day|over the 650-word cap (681)
+Naymark-010|1 2 0 0 0 0 0 2|idea_generation;valuation;sizing;psychology|principle|3-5 years|equities|Y|the further one looks, the more impactful it is to be approximately right on the earnings rather than on multiples.|stray half-sentence at the end (PDF page-break leftover)
+Druckenmille-WTSAS-001|1 0 0 0 0 0 0 2|selling|principle|any|equities|Y|If the original thesis is still viable, current downturns should be ignored.|secondary summary written by Hedgefund Alpha, not Druckenmiller's own words; no question; includes a table of contents; date unknown
+DeSpirito-021|0 0 0 0 0 0 0 1|career;psychology|biography|any|any|N|nothing is permanent|
+Einhorn-022|2 0 0 0 0 0 0 1|psychology;idea_generation;regime_cycle|market_view|any|equities|Y|there’s way fewer people competing with us for ideas|dated: Feb 2024; speaker labels inferred
+MaroneandR-007|1 0 2 1 0 0 0 0|regime_cycle;idea_generation|market_view|1-2 years|equities|Y|Banks and financials generally are good investments to consider after turmoil.|dated: Fall 2023
+HenryandMe-013|2 3 0 0 0 0 1 0|valuation;idea_generation|stock_pitch|3-5 years|equities|Y|I'd characterize it as a journey versus destination bet.|dated: Spring 2026
+Fogartyand-011|1 2 0 0 0 0 0 1|portfolio_management;risk|principle|any|equities|Y|We take very significant sector bets in the portfolio.|KN's reply seems to answer a different question (PDF layout)

@@ -69,3 +69,8 @@ python pipeline/ask.py chunks_all34.json "When should you sell a position?" --an
 ```
 `--answer` needs Claude API credentials: `ant auth login` (or set ANTHROPIC_API_KEY).
 This is keyword search only (rung 1 of the eval ladder): no vectors, tags, reranker or Qdrant yet.
+
+## Review sheet v3 (simple format)
+```
+python pipeline/build_review_simple.py chunks_all34.json "Pilot tag review v3.xlsx" tags/review_v3_new_tags.txt tags/pilot_tags_v2.txt --ids $(cat tags/review_v3_ids.txt)
+```

@@ -39,8 +39,8 @@ NOISE = {'Music', 'LAUGH', 'APPLAUSE', 'Laughter', 'Applause'}
 def id_prefix(name):
     """Speaker (first 12 letters); if that speaker has more than one file, add the venue's initials
     (e.g. Druckenmille-IGC) so chunk IDs never collide across files."""
-    spk = name.split(' - ')[0][:12].replace(' ', '')
-    same = [f for f in files if os.path.basename(f).split(' - ')[0][:12].replace(' ', '') == spk]
+    spk = re.sub(r'[^A-Za-z0-9]', '', name.split(' - ')[0][:12])   # letters/digits only, e.g. 'Dillon,Hubb' -> 'DillonHubb'
+    same = [f for f in files if re.sub(r'[^A-Za-z0-9]', '', os.path.basename(f).split(' - ')[0][:12]) == spk]
     if len(same) < 2:
         return spk
     venue = re.sub(r'\(.*?\)', '', name.split(' - ', 1)[1] if ' - ' in name else name)
