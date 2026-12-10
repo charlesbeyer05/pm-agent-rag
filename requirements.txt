@@ -1,5 +1,6 @@
 python-docx
 openpyxl
 pyyaml
-anthropic   # only for ask.py --answer
-# next stage (not used yet): qdrant-client, voyageai, rank-bm25, arize-phoenix
+python-dotenv   # reads your .env file (API key, library folder)
+anthropic       # only for ask.py --answer today; the agent will use it later
+# later stages (not used yet): qdrant-client, voyageai, rank-bm25, arize-phoenix, mcp

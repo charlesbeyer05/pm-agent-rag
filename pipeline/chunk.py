@@ -15,12 +15,9 @@ A chunk = one interviewer turn + the guest's reply.
 Settings live in config.yaml at the repo root."""
 import re, sys, json, os, hashlib, collections
 import glob
-try:
-    import yaml
-    _all = yaml.safe_load(open(os.path.join(os.path.dirname(__file__), '..', 'config.yaml')))
-    _cfg = _all['chunking']
-except Exception:
-    _all, _cfg = {}, {}
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from settings import CFG as _all, source_folder
+_cfg = _all.get('chunking', {})
 MIN = _cfg.get('min_words', 120)
 MAX = _cfg.get('max_words', 650)
 OVERLAP = _cfg.get('split_overlap_sentences', 2)
@@ -28,8 +25,7 @@ out = sys.argv[1]
 if len(sys.argv) > 3:
     ivw, files = set(sys.argv[2].split(',')), sys.argv[3:]
 else:
-    lib = _all['library']; src = lib['sources']['interviews']
-    folder = os.path.join(os.path.expanduser(lib['root']), src['folder'])
+    folder = source_folder('interviews')
     ivw, files = set(_cfg.get('interviewer_labels', [])), sorted(glob.glob(os.path.join(folder, '*.txt')))
     print(f"{len(files)} interview files from {folder}")
 lab = re.compile(r"^([A-Za-z&() .,'-]{1,40}):\s*(.*)$")
@@ -152,8 +148,7 @@ for a, b in zip(chunks, chunks[1:]):
         a['next_id'] = b['chunk_id']; b['prev_id'] = a['chunk_id']
 for c in chunks:
     c.setdefault('prev_id', None); c.setdefault('next_id', None)
-json.dump(chunks, open(out, 'w'), indent=1, ensure_ascii=False)
-import collections
+json.dump(chunks, open(out, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 for s, n in collections.Counter(c['source'] for c in chunks).items():
     ws = [c['words'] for c in chunks if c['source'] == s]
     print(f"{s[:40]:40} chunks={n} min={min(ws)} median={sorted(ws)[len(ws)//2]} max={max(ws)}")

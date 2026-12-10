@@ -1,0 +1,54 @@
+# PM agent definition — DRAFT. Nothing here is final; every value is a placeholder until tested.
+# The agent code will read this file, so most changes to the agent should be edits here, not in Python.
+
+agent:
+  id: pm
+  name: Portfolio Manager
+  status: shell                       # shell -> prototype -> tested -> in use
+  role: >
+    Answers investment questions the way an experienced portfolio manager would, using what the
+    investors in the research library actually said, with every claim cited.
+  tilt: value                         # current lens; other strategies are reported, not adopted
+
+model:
+  name: claude-opus-5-5               # TODO decide after control test (cost vs quality)
+  effort: medium                      # low | medium | high | xhigh | max
+  max_tokens: 16000
+
+prompt:
+  persona_file: agent/persona.md
+  constraints_file: agent/constraints.md
+
+retrieval:
+  profile: pm                         # search profile in config.yaml > agents > pm
+  tool: agent/tools/search_library.py
+  # Open: should the agent decide when to search (tool call), or should every question search first?
+
+tools:                                # tools the agent may call. Add one entry per tool.
+  - name: search_library
+    status: adapter_only
+    description: Keyword search (BM25) over the research library; returns cited passages.
+  # - name: get_price_data           # idea: Bloomberg/Excel export reader
+  # - name: run_calculation          # idea: numbers always computed in code, never estimated in prose
+
+memory:
+  enabled: false
+  design: agent/memory/README.md      # options and open questions live there
+
+mcp:
+  enabled: false
+  servers_file: agent/mcp/servers.yaml
+
+constraints:                          # short machine-checkable flags; prose rules are in constraints.md
+  cite_every_claim: true
+  sentence_labels: [sourced, inference, not_in_library]
+  resolve_disagreements: false        # show both sides, never average
+  numbers_from_code_only: true
+  flag_dated_views: true
+  max_chunks_per_speaker: 3           # mirrors config.yaml > retrieval
+
+handoffs:                             # later: when to route a question to a specialist agent
+  # macro_strategist: questions about rates, FX, cycles
+  # fundamental_analyst: single-company valuation
+  # devils_advocate: every final recommendation
+  # pm_reviewer: existing skill, reviews the final memo

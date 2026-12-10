@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "1. Build chunks (all interviews)",
+      "type": "debugpy", "request": "launch",
+      "program": "${workspaceFolder}/pipeline/chunk.py",
+      "args": ["chunks_all34.json"],
+      "cwd": "${workspaceFolder}", "console": "integratedTerminal", "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "name": "2. Search the library (asks for a question)",
+      "type": "debugpy", "request": "launch",
+      "program": "${workspaceFolder}/pipeline/ask.py",
+      "args": ["chunks_all34.json", "${input:question}"],
+      "cwd": "${workspaceFolder}", "console": "integratedTerminal", "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "name": "3. Agent health check",
+      "type": "debugpy", "request": "launch",
+      "program": "${workspaceFolder}/agent/run.py",
+      "args": ["--check", "${input:question}"],
+      "cwd": "${workspaceFolder}", "console": "integratedTerminal", "envFile": "${workspaceFolder}/.env"
+    }
+  ],
+  "inputs": [
+    { "id": "question", "type": "promptString", "description": "Question", "default": "When should you sell a position?" }
+  ]
+}

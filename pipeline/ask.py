@@ -21,10 +21,10 @@ What it does today (rung 1 of the evaluation ladder: keyword search only):
 Not here yet (so do not judge RAG on this alone): vector embeddings, tags/lens
 filters, reranker, Qdrant, Phoenix, the second-model support check.
 """
-import json, math, os, re, sys, collections, yaml
+import json, math, os, re, sys, collections
 
-ROOT = os.path.join(os.path.dirname(__file__), '..')
-CFG = yaml.safe_load(open(os.path.join(ROOT, 'config.yaml')))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from settings import CFG, source_folder
 R = CFG.get('retrieval', {})
 CANDIDATES = R.get('candidates', 50)
 KEEP = R.get('rerank_keep', 8)
@@ -52,8 +52,7 @@ def words(text):
 
 def headers():
     """Speaker / venue / date / URL from each interview file's header (read from the library folder)."""
-    lib = CFG['library']
-    folder = os.path.join(os.path.expanduser(lib['root']), lib['sources']['interviews']['folder'])
+    folder = source_folder('interviews')
     out = {}
     if not os.path.isdir(folder):
         return out
@@ -71,14 +70,20 @@ def headers():
     return out
 
 
+_INDEX = {}
+
+
 def bm25(chunks, query, k1=1.5, b=0.75):
-    docs = [words(c['question'] + ' ' + c['answer']) for c in chunks]
-    n, avg = len(docs), sum(map(len, docs)) / len(docs)
-    df = collections.Counter(w for d in docs for w in set(d))
+    key = id(chunks)                       # tokenise the library once per run, not once per question
+    if key not in _INDEX:
+        docs = [words(c['question'] + ' ' + c['answer']) for c in chunks]
+        _INDEX[key] = (docs, sum(map(len, docs)) / len(docs), collections.Counter(w for d in docs for w in set(d)))
+    docs, avg, df = _INDEX[key]
+    n = len(docs)
     q = set(words(query))
     scores = []
     for c, d in zip(chunks, docs):
-        tf = collections.Counter(d)
+        tf = collections.Counter(d)   # (fine at a few thousand chunks; a real index replaces this at the Qdrant stage)
         s = sum(math.log(1 + (n - df[w] + .5) / (df[w] + .5)) * tf[w] * (k1 + 1) /
                 (tf[w] + k1 * (1 - b + b * len(d) / avg)) for w in q if w in tf)
         scores.append(s)

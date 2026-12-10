@@ -1,0 +1,6 @@
+# MCP servers the agent may use. Empty on purpose. Example shape (not active):
+servers: []
+# - name: qdrant
+#   command: uvx mcp-server-qdrant
+#   env: {QDRANT_URL: "http://localhost:6333", COLLECTION_NAME: research_library}
+#   purpose: vector search over the library

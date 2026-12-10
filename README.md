@@ -27,17 +27,17 @@ See `docs/design.md` for why each choice was made and what could fool us.
 
 | Path | What it is |
 |---|---|
-| `config.yaml` | Every tunable setting (chunk sizes, lens threshold, retrieval sizes, targets) |
+| `config.yaml` | Every tunable pipeline setting (library folder, chunk sizes, retrieval sizes, per-agent search profiles) |
 | `taxonomy.yaml` | The label menu, versioned |
-| `pipeline/extract.py` | Pull plain text out of a .docx |
-| `pipeline/split.py` | Split the master document on its `===== FILE:` lines into one file per interview |
-| `pipeline/verify.py`, `contain.py` | Prove split files match their originals word for word |
-| `pipeline/dupes.py` | Find repeated passages and unnamed speaker turns |
-| `pipeline/inventory.py` | Build the inventory spreadsheet |
-| `pipeline/chunk.py` | Cut interviews into Q&A chunks with neighbor links |
-| `pipeline/build_review.py` | Check evidence quotes and build the human review spreadsheet |
+| `pipeline/` | **The RAG pipeline (working).** `settings.py` loads config + `.env`; `chunk.py` cuts interviews into Q&A chunks; `ask.py` searches them (BM25 today); the rest split, verify and review the source files |
+| `agent/` | **The PM agent (empty shell).** Definition (`schema.yaml`), persona, constraints, loop, tools, memory, MCP. See `agent/README.md` |
+| `evals/` | Control-group test plan and test questions (not running yet) |
 | `tags/` | Tag files (pilot: 3 interviews, 88 chunks; v2 = after first spot check) |
-| `data/` | Transcripts go here locally; not committed (see `data/README.md`) |
+| `docs/` | `design.md` (why each choice), `SETUP_WINDOWS.md` (install and run) |
+| `.vscode/` | One-click run entries (F5) and interpreter settings |
+| `data/` | Transcripts stay out of git; the library lives in the folder set by `LIBRARY_ROOT` |
+
+**Setup on Windows:** see `docs/SETUP_WINDOWS.md`.
 
 ## Quick start
 
@@ -51,8 +51,9 @@ Note: `chunk.py` takes the interviewer labels used in the files (e.g. `TANGEN` f
 `G&D` for Graham & Doddsville). Masters in Business files need extra handling: three of them mark turns as
 `[Speaker Changed]` instead of by name.
 
-## Status (2026-12-08)
+## Status (2026-12-10)
 
+- Agent: shell only (`agent/`). Nothing decided is coded; only the search bridge runs.
 - Done: 34 interviews split and verified; pilot of 3 interviews chunked and tagged (88 chunks, all quotes verified).
 - Spot check 1 (taxonomy v1): 21/40 agreement. Taxonomy v2 adds a Universal lens, trading_technicals, portfolio_management and tighter definitions. Spot check 2 (20 new chunks) pending.
 - Library: 34 interviews and 74 investor letters collected; textbooks and academic papers to come.
@@ -61,7 +62,6 @@ Note: `chunk.py` takes the interviewer labels used in the files (e.g. `TANGEN` f
 ## First test: ask the 34 interviews one question
 
 ```
-git checkout first-question-test
 pip install -r requirements.txt
 python pipeline/chunk.py chunks_all34.json                      # 866 chunks from library.root in config.yaml
 python pipeline/ask.py chunks_all34.json "When should you sell a position?"            # search only, no key
