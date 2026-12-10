@@ -21,7 +21,7 @@ for f in tag_files:
             continue
         cid, sc, topics, typ, hor, asset, ret, ev, flag = [x.strip() for x in line.rstrip('\n').split('|')]
         tags[cid] = dict(scores=list(map(int, sc.split())), topics=topics.replace(';', ', ').replace('_', ' '),
-                         type=typ.replace('_', ' '), horizon=hor, asset=asset, retrieve=ret, evidence=ev, flag=flag)
+                         type={'war_story': 'trading story'}.get(typ, typ.replace('_', ' ')), horizon=hor, asset=asset, retrieve=ret, evidence=ev, flag=flag)
 norm = lambda s: re.sub(r'\s+', ' ', s.replace('’', "'").replace('‘', "'").replace('“', '"').replace('”', '"'))
 
 wb = Workbook()
@@ -164,7 +164,7 @@ guide = [
     ("", ""),
     ("TOPICS", "idea generation, valuation, sizing, selling, risk, portfolio management, psychology, process team, regime cycle, trading technicals, career"),
     ("", ""),
-    ("TYPE", "principle = reusable rule | war story = a specific past trade | market view = an opinion tied to its date | stock pitch = case for one security | biography | small talk"),
+    ("TYPE", "principle = reusable rule | trading story = a specific past trade (formerly 'war story') | market view = an opinion tied to its date | stock pitch = case for one security | biography | small talk"),
     ("ASSET CLASS", "equities, rates, credit, fx, commodities, multi-asset, any"),
     ("TIME HORIZON", "How long the view or rule applies: e.g. months, 1-2 years, 3-5 years, cycle, any."),
     ("SEARCH THIS?", "No = biography or small talk. Kept on file but never handed to the agent."),
